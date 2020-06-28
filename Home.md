@@ -29,7 +29,7 @@ Dentro del directorio SQL, nos encontramos los siguientes ficheros, que debemos 
  - Trigger updInventory: Trigger que actualiza la información de las tabla 'inventory' y 'orders' cuando se finaliza la compra. El trigger también crea una alerta en la nueva tabla llamada 'alertas' si la cantidad en stock llega a cero (introducida con el script actualiza.sql).
 
 
-Podemos encontrar el diagrama entidad relación de la base de datos en el fichero E-R.
+Podemos encontrar el diagrama entidad relación de la base de datos en el fichero ER_diagram.pdf.
 
 
 ### Despliegue de la aplicación
